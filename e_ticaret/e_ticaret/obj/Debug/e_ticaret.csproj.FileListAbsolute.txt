@@ -1,0 +1,48 @@
+C:\Users\Buse\source\repos\e_ticaret\e_ticaret\bin\Debug\e_ticaret.exe.config
+C:\Users\Buse\source\repos\e_ticaret\e_ticaret\bin\Debug\e_ticaret.exe
+C:\Users\Buse\source\repos\e_ticaret\e_ticaret\bin\Debug\e_ticaret.pdb
+C:\Users\Buse\source\repos\e_ticaret\e_ticaret\bin\Debug\EntityFramework.dll
+C:\Users\Buse\source\repos\e_ticaret\e_ticaret\bin\Debug\EntityFramework.SqlServer.dll
+C:\Users\Buse\source\repos\e_ticaret\e_ticaret\bin\Debug\EntityFramework.xml
+C:\Users\Buse\source\repos\e_ticaret\e_ticaret\bin\Debug\EntityFramework.SqlServer.xml
+C:\Users\Buse\source\repos\e_ticaret\e_ticaret\obj\Debug\e_ticaret.csproj.AssemblyReference.cache
+C:\Users\Buse\source\repos\e_ticaret\e_ticaret\obj\Debug\e_ticaret.Form1.resources
+C:\Users\Buse\source\repos\e_ticaret\e_ticaret\obj\Debug\e_ticaret.Properties.Resources.resources
+C:\Users\Buse\source\repos\e_ticaret\e_ticaret\obj\Debug\e_ticaret.csproj.GenerateResource.cache
+C:\Users\Buse\source\repos\e_ticaret\e_ticaret\obj\Debug\e_ticaret.csproj.CoreCompileInputs.cache
+C:\Users\Buse\source\repos\e_ticaret\e_ticaret\obj\Debug\e_ticaret.csproj.Up2Date
+C:\Users\Buse\source\repos\e_ticaret\e_ticaret\obj\Debug\e_ticaret.exe
+C:\Users\Buse\source\repos\e_ticaret\e_ticaret\obj\Debug\e_ticaret.pdb
+C:\Users\Buse\source\repos\e_ticaret\e_ticaret\obj\Debug\e_ticaret.Form_CustomerProduct.resources
+C:\Users\Buse\Desktop\e_ticaret\e_ticaret\bin\Debug\e_ticaret.exe.config
+C:\Users\Buse\Desktop\e_ticaret\e_ticaret\bin\Debug\e_ticaret.exe
+C:\Users\Buse\Desktop\e_ticaret\e_ticaret\bin\Debug\e_ticaret.pdb
+C:\Users\Buse\Desktop\e_ticaret\e_ticaret\bin\Debug\EntityFramework.dll
+C:\Users\Buse\Desktop\e_ticaret\e_ticaret\bin\Debug\EntityFramework.SqlServer.dll
+C:\Users\Buse\Desktop\e_ticaret\e_ticaret\bin\Debug\EntityFramework.xml
+C:\Users\Buse\Desktop\e_ticaret\e_ticaret\bin\Debug\EntityFramework.SqlServer.xml
+C:\Users\Buse\Desktop\e_ticaret\e_ticaret\obj\Debug\e_ticaret.csproj.AssemblyReference.cache
+C:\Users\Buse\Desktop\e_ticaret\e_ticaret\obj\Debug\e_ticaret.Form1.resources
+C:\Users\Buse\Desktop\e_ticaret\e_ticaret\obj\Debug\e_ticaret.Form_CustomerProduct.resources
+C:\Users\Buse\Desktop\e_ticaret\e_ticaret\obj\Debug\e_ticaret.Properties.Resources.resources
+C:\Users\Buse\Desktop\e_ticaret\e_ticaret\obj\Debug\e_ticaret.csproj.GenerateResource.cache
+C:\Users\Buse\Desktop\e_ticaret\e_ticaret\obj\Debug\e_ticaret.csproj.CoreCompileInputs.cache
+C:\Users\Buse\Desktop\e_ticaret\e_ticaret\obj\Debug\e_ticaret.csproj.Up2Date
+C:\Users\Buse\Desktop\e_ticaret\e_ticaret\obj\Debug\e_ticaret.exe
+C:\Users\Buse\Desktop\e_ticaret\e_ticaret\obj\Debug\e_ticaret.pdb
+C:\Users\Buse\Desktop\2312503060 Buse Şimşek\e_ticaret\e_ticaret\bin\Debug\e_ticaret.exe.config
+C:\Users\Buse\Desktop\2312503060 Buse Şimşek\e_ticaret\e_ticaret\bin\Debug\e_ticaret.exe
+C:\Users\Buse\Desktop\2312503060 Buse Şimşek\e_ticaret\e_ticaret\bin\Debug\e_ticaret.pdb
+C:\Users\Buse\Desktop\2312503060 Buse Şimşek\e_ticaret\e_ticaret\bin\Debug\EntityFramework.dll
+C:\Users\Buse\Desktop\2312503060 Buse Şimşek\e_ticaret\e_ticaret\bin\Debug\EntityFramework.SqlServer.dll
+C:\Users\Buse\Desktop\2312503060 Buse Şimşek\e_ticaret\e_ticaret\bin\Debug\EntityFramework.xml
+C:\Users\Buse\Desktop\2312503060 Buse Şimşek\e_ticaret\e_ticaret\bin\Debug\EntityFramework.SqlServer.xml
+C:\Users\Buse\Desktop\2312503060 Buse Şimşek\e_ticaret\e_ticaret\obj\Debug\e_ticaret.csproj.AssemblyReference.cache
+C:\Users\Buse\Desktop\2312503060 Buse Şimşek\e_ticaret\e_ticaret\obj\Debug\e_ticaret.Form1.resources
+C:\Users\Buse\Desktop\2312503060 Buse Şimşek\e_ticaret\e_ticaret\obj\Debug\e_ticaret.Form_CustomerProduct.resources
+C:\Users\Buse\Desktop\2312503060 Buse Şimşek\e_ticaret\e_ticaret\obj\Debug\e_ticaret.Properties.Resources.resources
+C:\Users\Buse\Desktop\2312503060 Buse Şimşek\e_ticaret\e_ticaret\obj\Debug\e_ticaret.csproj.GenerateResource.cache
+C:\Users\Buse\Desktop\2312503060 Buse Şimşek\e_ticaret\e_ticaret\obj\Debug\e_ticaret.csproj.CoreCompileInputs.cache
+C:\Users\Buse\Desktop\2312503060 Buse Şimşek\e_ticaret\e_ticaret\obj\Debug\e_ticaret.csproj.Up2Date
+C:\Users\Buse\Desktop\2312503060 Buse Şimşek\e_ticaret\e_ticaret\obj\Debug\e_ticaret.exe
+C:\Users\Buse\Desktop\2312503060 Buse Şimşek\e_ticaret\e_ticaret\obj\Debug\e_ticaret.pdb
